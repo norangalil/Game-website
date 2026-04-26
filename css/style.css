@@ -1,0 +1,542 @@
+h1,h2,h3,h4,h5,h6 ,.game-name{
+      font-family: "Days One", sans-serif;
+
+}
+
+
+  :root{
+    --white-color:#fff;
+    --main-color:#cbfe1c;
+    --gray-color:#99a1af;
+  }
+
+ 
+.text-color{
+    color: #cbfe1c;
+}
+
+
+
+/* nav */
+
+.logo{
+    color: var(--main-color)
+;
+}
+.btn-signin{
+    background-color: var(--main-color);
+    color: black;
+    font-weight:bold ;
+    padding:  5px 15px 5px 15px; border-radius: 8px;
+}
+.btn-signin:hover
+{
+ background-image:  linear-gradient(90deg, #0000, #fff6, #0000);
+  
+}
+
+/* Home-Section */
+.home{
+    background-image: linear-gradient( rgb(0, 0, 0,.9) , rgb(0, 0, 0 , .9)),url(../images/hero-bg.jpg);
+    background-size: cover;
+    background-position: center center;
+    min-height: 100vh;
+}
+h1 span{
+    color: var(--main-color);
+}
+.left-side h1{
+    font-size: 72px;
+}
+.start-btn{
+    background-color: var(--main-color);
+font-family: "Chakra Petch", sans-serif;
+font-weight: bold;
+font-size: 14px;
+    border-radius: 10px;
+
+}
+
+.watch-btn{
+    border-color: var(--main-color);
+    color: var(--main-color);
+    font-size: 14px;
+    margin-left: 10px;
+    font-weight: bold;
+    background-color: transparent;
+    border-radius: 10px;
+}
+.img-home{
+   height: 25rem;
+  max-width: 35rem;
+  margin: auto;
+}
+.hero-img{
+width: 100%;
+height: 100%;
+object-fit: cover;
+    border: 3px solid var(--main-color);
+    border-color: var(--main-color);
+}
+.player{
+    background-color: #0B0E13
+;
+border: 1px solid #99a1af;
+position: absolute;
+bottom: -20px;
+left: -20px;
+}
+
+/* Latest Game -section */
+
+.carousel-indicators {
+    position: absolute;
+    right: 0;
+    bottom: -80px;
+    left: 0;
+    z-index: 2;
+    display: flex;
+    justify-content: center;
+    padding: 0;
+    margin-right: 15%;
+    margin-bottom: 1rem;
+    margin-left: 15%;
+}
+
+
+
+
+.game1{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.game-1-box {
+  width: 25rem ;;
+  height: 18rem;
+  overflow: hidden;
+  border-radius: 15px; 
+margin: auto;
+position: relative;
+}
+.type-game{
+    background-color: rgba(9, 9, 9, 0.588);
+    
+}
+.layer{
+background: radial-gradient(
+    circle,
+    rgba(203, 254, 28, 0) 40%,   
+    rgba(203, 254, 28, 0) 100% 
+  );   
+  
+position: absolute;
+    top: 0;
+left: 0;
+width: 100%;
+height: 100%;
+transition: all 0.3s;
+
+
+}
+
+.p-wrapper{
+    position: absolute;
+    top: 100%;
+    margin-left: 10px;
+    font-weight: bold;
+    transition: all 0.3s;
+}
+.game-wrapper{
+    position: absolute;
+    bottom: 100%;
+    margin-left: 4px;
+    transition: all 0.3s;
+}
+
+.game-1-box:hover .layer{
+cursor: pointer;
+background: radial-gradient(
+    circle,
+    rgba(203, 254, 28, 0) 40%,   
+    rgba(203, 254, 28, 0.8) 100% 
+  );   
+  
+}
+.game-1-box:hover img{
+    cursor: pointer;
+    transition: all 0.3s;
+ transform: scale(1.05);
+}
+.game-1-box:hover .p-wrapper{
+    cursor: pointer;
+ top: 80%;
+}
+.game-1-box:hover .game-wrapper{
+    cursor: pointer;
+ bottom: 80%;
+}
+.title {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem; 
+  color: var(--main-color);
+  font-weight: bold;
+    font-family: "Chakra Petch", sans-serif;
+
+}
+
+.title::before {
+     content: '';
+  height: 2px;
+  width: 60px;
+    background-image: linear-gradient(
+  to left,
+  var(--main-color) 80%,
+  #0b0e13 100%
+);
+}
+.title::after {
+  content: '';
+  height: 2px;
+  width: 60px;
+background-image: linear-gradient(
+  to right,
+  var(--main-color) 80%,
+  #0b0e13 100%
+);
+
+}
+.sub-title{
+    font-size: 3rem;
+    color: var(--white-color);
+}
+.latest-games , .what-we-do , .team{
+    background-color: #0b0e13
+;
+}
+
+/* what we do sectoion */
+.sub-title-whatWeDo{
+    font-size: 3rem;
+  font-family: "Chakra Petch", sans-serif;
+  color: var(--white-color);
+  font-weight: bold;
+}
+.game-card{
+    height: 280px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-radius: 15px;
+    background-color: #1A1A1A;
+    position: relative;
+    overflow: hidden;
+}
+.icon-card{
+    background-color:#1e2939
+;
+font-size: 26px;
+
+}
+
+.triangle-left{
+    border-left: 30px solid var(--main-color);
+    border-bottom: 30px solid #1A1A1A;
+    background-color: white;
+    position: absolute;
+    top: -18px;
+    left: -15px;
+    transition: all 0.3s;
+}
+
+.triangle-right{
+     border-bottom: 30px solid var(--main-color);
+    border-left: 30px solid #1A1A1A;
+    background-color: white;
+    position: absolute;
+    bottom: -20px;
+    right: -30px;
+    transition: all 0.3s; 
+}
+
+.game-card:hover .triangle-left{
+      top: 18px;
+    left: 15px;
+}
+.game-card:hover .triangle-right{
+      bottom: 18px;
+    right: 20px;
+
+}
+.game-card:hover{
+ border: 2px solid var(--main-color);
+}
+.game-card:hover .icon-card{
+    background-color: var(--main-color);
+    color: black;
+}
+
+/* slider Section */
+.img-slider{
+    height: 6rem; 
+    border-radius: 6px;
+}
+
+.slider {
+  overflow: hidden;
+  background-image: radial-gradient( 
+    ellipse 50% 90% at center  ,
+    rgba(203, 254, 28, .8) 10%,   
+    #0B0E13 50% 
+  );
+  
+}
+
+.show {
+  display: flex;
+  gap: 20px;
+  width: max-content;
+}
+
+.left{   
+ animation: scrollLeft 20s linear infinite ;
+}
+@keyframes scrollLeft {
+        from{
+            transform: translateX(0)
+        }
+        to{
+            transform: translateX(calc(-50%));
+        }
+    }
+
+    .right{
+         animation: scrollRight 20s linear infinite ;
+    }
+    @keyframes scrollRight {
+        from{
+            transform: translateX(0)
+        }
+        to{
+            transform: translateX(calc(50%));
+        }
+    }
+
+
+    /* Team Section */
+.team-border{
+    width: 284px;
+    height: 320px;
+    position: relative;
+    overflow: hidden;
+}
+.img-team{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+ border-radius: 12px;
+  transition: 0.3s ease;
+    display: block;
+
+}
+.text{
+    position: absolute;
+    bottom: 0px;
+    left: 20px;
+}
+
+
+
+.team-border {
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.img-team:hover{
+    cursor: pointer;
+}
+
+.filter-layer {
+  position: absolute;
+  inset: 0;
+  background: rgba(255, 255, 255, 0); 
+  backdrop-filter: grayscale(100%);
+  transition: 0.6s ease;
+  z-index: 2;
+}
+
+.team-border:hover .filter-layer {
+cursor: pointer;
+transform: translateY(-100%);
+}
+
+
+.name{
+    position: absolute;
+    bottom: 15px;
+    right: 15px;
+    color: var(--main-color);
+    writing-mode: vertical-lr;
+    font-weight: bold;
+}
+
+/* Contact-us Section */
+.contact-us{
+    background-color: #101828
+;
+}
+.contact-info{
+    background-color: #1e2939;
+    padding: 20px 20px 40px 20px;
+    border-radius: 12px;
+}
+.icon-shape{
+    width: 60px;
+  height: 60px;
+  background-color: var(--main-color); 
+  border-radius: 50%;
+  font-size: 24px;
+  color: black;
+}
+
+.join-commnity{
+background-image: linear-gradient(to right, #cbfe1c, #05df72);
+border-radius: 12px;
+padding: 30px;
+}
+.icon-wrapper{
+width: 40px;
+  height: 40px;
+  background-color: black; 
+  border-radius: 50%;
+  font-size: 18px;
+  color: var(--main-color);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+ 
+}
+
+/* form  */
+
+form{
+    background-color: #1e2939;
+    color: var(--white-color);
+    padding: 35px;
+    border-radius: 12px;
+    width: 100%;
+    margin-top: 25px;
+}
+.form-group label{
+    display: block;
+    margin-bottom: 10px;
+    margin-top: 5px;
+}
+.form-group input , .form-group select{
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    background-color: #364153;
+    border: 1px solid #364153
+;
+}
+.form-group input:focus{
+    border-color: var(--main-color);
+     outline: none;
+}
+textarea:focus{
+        border-color: var(--main-color);
+     outline: none;
+
+}
+
+textarea{
+     width: 100%;
+    height: 130px;
+    border-radius: 8px;
+    resize: none;
+    background-color: #364153
+;
+border: 1px solid #364153
+;
+}
+.f-name , .l-name{
+width: 50%;
+}
+
+form button{
+    background-color: var(--main-color);
+    color: black;
+    text-align: center;
+    padding: 15px;
+    border-radius: 10px;
+  font-family: "Chakra Petch", sans-serif;
+  width: 100%;
+  font-weight: bold;
+  font-size: 18px;
+ 
+}
+
+/* footer */
+.footer {
+  background-color: #000;
+  color: #fff;
+}
+
+.footer-decrip{
+    width: 65%;
+    color:#9ca3af ;
+}
+.logo {
+  color: var(--main-color);
+  font-weight: bold;
+}
+
+.footer h6 {
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.footer ul li {
+  color: #9ca3af;
+  margin-bottom: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.footer ul li:hover {
+  color: var(--main-color);
+}
+
+.social i {
+  color: #9ca3af;
+  margin-right: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.social i:hover {
+  color: var(--main-color);
+}
+
+hr {
+  border-color: white;
+}
+.copy-rights{
+    color:#9ca3af ;
+}
+
+.links a {
+  color: #9ca3af;
+  margin-left: 20px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.links a:hover {
+  color: var(--main-color);
+}
